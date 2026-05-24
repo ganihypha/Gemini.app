@@ -102,14 +102,16 @@ Based on research into Gemini psychology, the most common pain points are:
 
 ## 🌐 URLs
 
-- **Sandbox Preview**: Available via the deployment service
-- **Production**: To be deployed at https://twinmind.pages.dev (after Cloudflare deploy)
-- **GitHub**: To be pushed
+- **🚀 Production**: https://twinmind-gemini.pages.dev
+- **🚀 Deployment URL**: https://bd5858d8.twinmind-gemini.pages.dev
+- **📦 GitHub**: https://github.com/ganihypha/Gemini.app
+- **🧪 Sandbox Preview**: https://3000-iyjvtblruft7hkyu3vmmf-5634da27.sandbox.novita.ai
 
 ## 📅 Deployment Status
 
+- **Production**: ✅ Live at https://twinmind-gemini.pages.dev
 - **Local Sandbox**: ✅ Running on port 3000 via PM2 + Wrangler Pages dev
-- **Production**: ⏳ Pending Cloudflare deploy
+- **GitHub**: ✅ Pushed to `main` branch
 - **Last Updated**: 2026-05-24
 
 ---
